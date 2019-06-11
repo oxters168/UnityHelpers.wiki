@@ -4,7 +4,7 @@ UnityHelpers currently provides:
 1. CameraHelpers
 2. RectHelpers
 3. VectorHelpers
-4. ObjectPool
+4. [ObjectPool](https://github.com/oxters168/UnityHelpers/wiki/Object-Pool)
 
 ***
 
