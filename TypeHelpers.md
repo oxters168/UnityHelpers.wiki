@@ -1,0 +1,10 @@
+## Functions
+- GetTypes
+- GetTypesAssignableFrom
+- IsType
+- GetDefaultValue
+- ParseType
+- FindType
+- IsListType
+- GetElementTypeOfListType
+- IsObsolete
