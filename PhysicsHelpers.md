@@ -1,0 +1,13 @@
+## Functions
+- CastRays
+- CalculateRequiredTorque
+- CalculateRequiredTorqueForRotation
+- CalculateAntiGravityForce
+- CalculateRequiredVelocityForPosition
+- CalculateRequiredForceForPosition
+- CalculateRequiredForceForSpeed
+- CalculateRequiredVelocityForPosition
+- IsGrounded
+- RaycastFromBounds
+- GetPointInBounds
+- PredictPosition
