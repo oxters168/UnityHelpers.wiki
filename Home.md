@@ -1,96 +1,26 @@
 UnityHelpers is a place where I keep all my commonly used functions and classes. Everyone is welcome to use them.
 
 ## Extensions
-* BoundsHelpers
-* CameraHelpers
-* MathHelpers
-* MeshHelpers
-* QuaternionHelpers
-* RectHelpers
-* RectTransformHelpers
-* Texture2DHelpers
-* VectorHelpers
+- [BoundsHelpers](https://github.com/oxters168/UnityHelpers/wiki/BoundsHelpers)
+- [CameraHelpers](https://github.com/oxters168/UnityHelpers/wiki/CameraHelpers)
+- [EditorHelpers](https://github.com/oxters168/UnityHelpers/wiki/EditorHelpers)
+- [EnumerableHelpers](https://github.com/oxters168/UnityHelpers/wiki/EnumerableHelpers)
+- [GuidHelpers](https://github.com/oxters168/UnityHelpers/wiki/GuidHelpers)
+- [JointHelpers](https://github.com/oxters168/UnityHelpers/wiki/JointHelpers)
+- [MathHelpers](https://github.com/oxters168/UnityHelpers/wiki/MathHelpers)
+- [MeshHelpers](https://github.com/oxters168/UnityHelpers/wiki/MeshHelpers)
+- [PhysicsHelpers](https://github.com/oxters168/UnityHelpers/wiki/PhysicsHelpers)
+- [QuaternionHelpers](https://github.com/oxters168/UnityHelpers/wiki/QuaternionHelpers)
+- [RectHelpers](https://github.com/oxters168/UnityHelpers/wiki/RectHelpers)
+- [RectTransformHelpers](https://github.com/oxters168/UnityHelpers/wiki/RectTransformHelpers)
+- [Texture2DHelpers](https://github.com/oxters168/UnityHelpers/wiki/Texture2DHelpers)
+- [TypeHelpers](https://github.com/oxters168/UnityHelpers/wiki/TypeHelpers)
+- [VectorHelpers](https://github.com/oxters168/UnityHelpers/wiki/VectorHelpers)
 
 ## Tools
-* Camera Modes (I'll probably add how to use later)
-* DDSLoader
-* [ObjectPool](https://github.com/oxters168/UnityHelpers/wiki/Object-Pool)
-* TaskManager (I'll add how to use later)
-* UI Stuff (Draggable, sizable, etc)
-* Miscellaneous (I don't know where to put these, but they're there)
-
-***
-
-### BoundsHelpers
-* GetTotalBounds
-* GetBounds
-* Combine
-* HasPointInTotalBounds
-* HasPointInBounds
-
-### CameraHelpers
-* PerspectiveDistanceFromWidth
-* PerspectiveDistnaceFromHeight
-* PerspectiveFrustum
-* PerspectiveFrustumAtNear
-* Aspectify
-* PaddedMinMax
-
-### MathHelpers
-* SetDecimalPlaces
-
-### MeshHelpers
-* Append
-* ManipulateVertices
-* IsPointOnSurfaceOf
-* CalculateTriangleCenter
-* CalculateTriangleNormal
-* CalculateTriangleArea
-* PointInTriangle
-* DecimateByTriangleCount
-* DecimateByVertexCount
-* GenerateConvexHull
-
-### QuaternionHelpers
-* IsValid
-* FixNaN
-* SetDecimalPlaces
-
-### RectHelpers
-* Draw
-* Grow
-* ResizeFromCenter
-* ScaleFromCenter
-
-### RectTransformHelpers (Seems I forgot to comment these)
-* CalculatePivotPercentFromCenter
-* RemovePivotOffset
-* ShiftPivot
-* GetRealLocalPosition
-* GetRealLocalMin
-* GetRealLocalMax
-* GetPositionRelativeTo
-
-### Texture2DHelpers
-* ToSprite
-* FlipHorizontal
-* FlipVertical
-* DecompressRawBytes
-* DecomressBGR888
-* DecompressBGRA8888
-* DecompressDXT1
-* DecompressDXT3
-* DecompressDXT5
-
-### VectorHelpers
-* xy
-* xz
-* yz
-* Planar
-* Add
-* Average
-* FixNaN
-* Clamp
-* ToCircle
-* ToSquare
-* SetDecimalPlaces
+- Camera Modes (I'll probably add how to use later)
+- DDSLoader
+- [ObjectPool](https://github.com/oxters168/UnityHelpers/wiki/Object-Pool)
+- TaskManager (I'll add how to use later)
+- UI Stuff (Draggable, sizable, etc)
+- Miscellaneous (I don't know where to put these, but they're there)
