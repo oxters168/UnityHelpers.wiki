@@ -1,0 +1,10 @@
+## Functions
+- ToSprite
+- FlipHorizontal
+- FlipVertical
+- DecompressRawBytes
+- DecomressBGR888
+- DecompressBGRA8888
+- DecompressDXT1
+- DecompressDXT3
+- DecompressDXT5
